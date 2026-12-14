@@ -10,3 +10,7 @@
 <p align="center">
   🔥 Turning ideas into intelligent systems 🔥
 </p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Gourav-93/mayankparmar2004/output/github-contribution-grid-snake-dark.svg%22 alt="Contribution Snake Animation"/>
+</p>
