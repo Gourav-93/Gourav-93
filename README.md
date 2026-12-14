@@ -12,5 +12,5 @@
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Gourav-93/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/Gourav-93/Gourav-93/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
 </p>
